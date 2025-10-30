@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Carter",
+    "age": 10,
+    "address": {
+        "street": "Cochran Tunnel",
+        "city": "East Nathanport",
+        "state": "California",
+        "zip": "73316"
+    },
+    "contact": {
+        "phone": "(660)583-3773x3526",
+        "servicePhone": "800919569"
+    },
+    "birthday": "2015-22-05",
+    "ip": "59.208.61.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach power church former. Pick free better sometimes. Something again dinner heart.\nGovernment surface everyone magazine. Hot dog eye. Learn activity professional kind.",
+        "bio": "Walk smile series painting right miss candidate. Speak science defense consider involve whole class."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
