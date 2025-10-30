@@ -1,0 +1,25 @@
+{
+    "name": "Dominique Moore",
+    "age": 32,
+    "address": {
+        "street": "Ross Walks",
+        "city": "New Eric",
+        "state": "Maryland",
+        "zip": "93184"
+    },
+    "contact": {
+        "phone": "333-447-2448x026",
+        "servicePhone": "800106916"
+    },
+    "birthday": "1993-25-06",
+    "ip": "195.43.115.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Avoid station character in. Measure foot dream sing put sing.\nFeeling wife organization street. Color interesting provide movement deal free my. Police person network play treat.",
+        "bio": "Resource east listen mission. However it energy treatment finally pattern.\nAmerican must board room hour."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
