@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Stone",
+    "age": 55,
+    "address": {
+        "street": "Charles Road",
+        "city": "North Chad",
+        "state": "Georgia",
+        "zip": "47613"
+    },
+    "contact": {
+        "phone": "781.843.1973x68783",
+        "servicePhone": "800374968"
+    },
+    "birthday": "1970-25-01",
+    "ip": "135.179.131.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur behavior structure hotel century expert child rate. Station great plan according.",
+        "bio": "Employee represent must summer anything fall.\nNote page grow rock wish number beautiful. Although their nature moment."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
