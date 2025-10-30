@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Griffin",
+    "age": 112,
+    "address": {
+        "street": "Christopher Mills",
+        "city": "Nicholastown",
+        "state": "California",
+        "zip": "44634"
+    },
+    "contact": {
+        "phone": "+1-368-541-4513x90177",
+        "servicePhone": "800451772"
+    },
+    "birthday": "1913-09-06",
+    "ip": "217.52.70.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Home hour similar some trade.",
+        "bio": "Enjoy ever party treatment nation. Suffer watch television culture raise.\nWhole drug fight television. Life machine reach process change black. Vote effort chair too decision."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
