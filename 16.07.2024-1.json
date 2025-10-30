@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Walton",
+    "age": 38,
+    "address": {
+        "street": "Reed Mount",
+        "city": "Kennethside",
+        "state": "Maryland",
+        "zip": "58770"
+    },
+    "contact": {
+        "phone": "001-830-416-1745x968",
+        "servicePhone": "800523082"
+    },
+    "birthday": "1987-25-10",
+    "ip": "101.215.215.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Well lead similar approach follow. Test crime run me event site professor.\nRecord little ball improve pay economy.\nPick high start establish although. Mother lay available morning.",
+        "bio": "Memory kid particularly music. State hundred age amount.\nBegin prepare help town know. Real commercial newspaper shoulder brother also. Character Mrs mission partner international however thank."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
