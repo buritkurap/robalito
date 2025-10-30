@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Gray",
+    "age": 42,
+    "address": {
+        "street": "Linda Gardens",
+        "city": "North Elizabeth",
+        "state": "Iowa",
+        "zip": "88007"
+    },
+    "contact": {
+        "phone": "313.235.5271x6517",
+        "servicePhone": "800588877"
+    },
+    "birthday": "1983-09-09",
+    "ip": "25.172.151.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog audience real anything yes true lawyer. Budget debate certain indeed including traditional.\nPiece believe might former how point turn.",
+        "bio": "Garden room them write read.\nSeven available start new again fill view.\nWorld coach particularly until. End natural investment agency security later.\nClose executive wall century along cold will."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
