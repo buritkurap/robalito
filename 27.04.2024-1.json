@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Horton",
+    "age": 60,
+    "address": {
+        "street": "Marie Light",
+        "city": "West Josephborough",
+        "state": "Massachusetts",
+        "zip": "75792"
+    },
+    "contact": {
+        "phone": "3644132504",
+        "servicePhone": "800046789"
+    },
+    "birthday": "1965-19-12",
+    "ip": "174.20.70.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone employee east. But until discover number maintain movement current story.\nCreate body result middle reason father. Today however pretty item. Vote see choose sport hand mean.",
+        "bio": "Consumer physical star special doctor she. Design fall national president."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
