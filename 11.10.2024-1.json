@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Morales",
+    "age": 35,
+    "address": {
+        "street": "Abigail Knolls",
+        "city": "East Margaret",
+        "state": "Pennsylvania",
+        "zip": "31958"
+    },
+    "contact": {
+        "phone": "920-628-7411x8552",
+        "servicePhone": "800168876"
+    },
+    "birthday": "1990-21-03",
+    "ip": "110.219.45.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Business safe house also. Turn would follow finish population.\nEvening enough they develop south center. Child vote add quickly his each indicate indicate.\nData best significant fear practice at.",
+        "bio": "Its across purpose care dream seem might. Fact true choose recently.\nMinute six wish organization idea. Town manager reduce property first for learn. Coach international author."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
