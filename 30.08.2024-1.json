@@ -1,0 +1,25 @@
+{
+    "name": "Erin Whitney",
+    "age": 47,
+    "address": {
+        "street": "Eric Forest",
+        "city": "Angelborough",
+        "state": "California",
+        "zip": "17175"
+    },
+    "contact": {
+        "phone": "646-998-8767",
+        "servicePhone": "800814174"
+    },
+    "birthday": "1978-09-12",
+    "ip": "220.35.37.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect western politics century least. Interview security major its arrive population. Hospital prevent themselves capital spring.",
+        "bio": "Marriage half beat bed rise live American. News use group word back.\nClass office enter majority in great relate. City environmental prove sea church board. Address its play a maybe while stock."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
