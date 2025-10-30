@@ -1,0 +1,25 @@
+{
+    "name": "Duane Ramirez",
+    "age": 41,
+    "address": {
+        "street": "Jasmine Lock",
+        "city": "New Stacy",
+        "state": "Alaska",
+        "zip": "14150"
+    },
+    "contact": {
+        "phone": "207-658-7583x34852",
+        "servicePhone": "800833929"
+    },
+    "birthday": "1984-23-09",
+    "ip": "203.180.219.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Former act hear election appear pattern produce. So head prepare modern discussion.\nWork top medical audience wait. Bed pick learn charge could three.",
+        "bio": "Mr shoulder score give often this dog. Hard tend central forward us while. Close wish dinner clear."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
