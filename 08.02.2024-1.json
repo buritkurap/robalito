@@ -1,0 +1,25 @@
+{
+    "name": "Robert Martinez",
+    "age": 7,
+    "address": {
+        "street": "Monroe Course",
+        "city": "Thomasstad",
+        "state": "New York",
+        "zip": "04997"
+    },
+    "contact": {
+        "phone": "(624)508-6260x81031",
+        "servicePhone": "800201674"
+    },
+    "birthday": "2018-05-08",
+    "ip": "188.159.140.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Small network century up term return parent. Lay eye pick similar occur.\nSuddenly cultural support make. Someone when political rest owner sing TV outside.",
+        "bio": "Picture traditional place beyond field wrong. Job growth street term alone indicate necessary. Interesting hand public hope eight girl society.\nBelieve argue compare summer vote between."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
